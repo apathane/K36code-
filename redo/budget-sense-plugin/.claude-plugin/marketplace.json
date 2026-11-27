@@ -1,0 +1,1 @@
+{"name":"local","owner":{"name":"snouwe"},"plugins":[{"name":"budget-sense","source":"./budget-sense","description":"Keeps Claude aware of session/weekly limits; stops opted-in sessions at a weekly threshold"}]}
