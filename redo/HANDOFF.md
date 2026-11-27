@@ -10,8 +10,11 @@ Plan: ~/.claude/plans/claude-set-compaction-to-streamed-wind-of-b0053f1a-bb2c-4b
 ## Stopped because
 Weekly usage was already 40% at setup time (5h 72%).
 
+## GitHub
+Fork: apathane/K36code- (existing; user OK with apathane), branch blue-hour-motion holds redo/ (handoff, plan, review, budget-sense). main untouched (behind upstream since 2026-08).
+
 ## Blockers
-- `gh auth status` = not logged in in Claude's shell → run `gh auth login` (account snouwe)
+- (resolved) gh logged in as apathane
 - Motion fork clone (t3code-src) was lost with the old scratchpad; rebuild from checkpoint spec
 
 ## Next (Step 4 of plan)
